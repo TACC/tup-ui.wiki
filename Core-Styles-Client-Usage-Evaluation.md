@@ -1,6 +1,6 @@
 # What Uses Core-Styles?
 
-Reports what clients do / will use which modules in order to determine where core-styles should live, and whether to break it up.
+Reports what clients do / will use which modules. Help determine where core-styles should live and whether to break it up.
 
 > Last Updated: 2022-07-21 (no future updates expected) (temporary page)
 
