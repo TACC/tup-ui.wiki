@@ -97,7 +97,7 @@ Count: 56
 
 ## Portal
 
-* A Portal-only copy is sensible
+\* denotes where a Portal-only copy (not in core-styles) is sensible
 
 ### Are Used by Core-Components
 
