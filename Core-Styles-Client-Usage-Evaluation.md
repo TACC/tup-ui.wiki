@@ -4,6 +4,19 @@ Reports what clients do / will use which modules. Help determine where core-styl
 
 > Last Updated: 2022-07-21 (no future updates expected) (temporary page)
 
+## Summary
+
+**62\* total CSS modules in Core-Styles**
+
+* 17 modules for all current clients: Core-CMS, TUP-UI, Core-Portal (not all using, but should be)
+* 56 modules used by Core-CMS.
+* 10 modules used by TUP-UI (7 of which used by Core-Portal)
+* 7 modules available to Core-Portal (not used yet) (were sourced to Core-Styles)
+
+Only 4 modules truly 100% benefit from being shared between any portal and the CMS (`bootstrap.form`, `c-button`, `c-page`, `o-flex-item-table-wrap`).
+
+<sup>\* Only coincidentally matches % of modules solely for CMS.</sup>
+
 ## CMS & Components & Portal
 
 ### Are / Should be / Will be Used by All Current Clients
