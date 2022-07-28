@@ -7,16 +7,16 @@ Reports what clients do / will use which modules. Help determine where core-styl
 ## Abstract
 
 Of Core-Styles modules:
-- **62% are solely for Core-CMS**
+- **65% are solely for Core-CMS**
 - 90% are used by Core-CMS
 
 ## Summary
 
-**62\* total CSS modules in Core-Styles**\
-<sub>\* Only coincidentally matches % of modules solely for CMS.</sub>
+**62 total CSS modules in Core-Styles**\
 
 * 17 modules for all current clients: Core-CMS, TUP-UI, Core-Portal (not all using, but should be)
 * 56 modules used by Core-CMS.
+* 40 modules used __only__ by Core-CMS.
 * 10 modules used by TUP-UI (7 of which used by Core-Portal)
 * 7 modules available to Core-Portal (not used yet) (were sourced to Core-Styles)
 
@@ -111,6 +111,53 @@ Count: 56
 @tacc/core-styles/src/lib/_imports/trumps/    tacc-search-bar.css
 @tacc/core-styles/src/lib/_imports/trumps/    u-empty.css
 @tacc/core-styles/src/lib/_imports/trumps/    u-hide.css
+@tacc/core-styles/src/lib/_imports/trumps/    u-nested-text-content.css
+```
+
+### Are Used _Only_ by Core-CMS
+
+Count: 40
+
+```css
+@tacc/core-styles/src/lib/_imports/components/bootstrap.container.css
+@tacc/core-styles/src/lib/_imports/components/bootstrap.figure.css
+@tacc/core-styles/src/lib/_imports/components/bootstrap.pagination.css
+@tacc/core-styles/src/lib/_imports/components/c-callout.css
+@tacc/core-styles/src/lib/_imports/components/c-card.css
+@tacc/core-styles/src/lib/_imports/components/c-footer.css
+@tacc/core-styles/src/lib/_imports/components/c-image-map.css
+@tacc/core-styles/src/lib/_imports/components/c-image-map.skin.css
+@tacc/core-styles/src/lib/_imports/components/c-image-map.structure.css
+@tacc/core-styles/src/lib/_imports/components/c-nav.css
+@tacc/core-styles/src/lib/_imports/components/c-recognition.css
+@tacc/core-styles/src/lib/_imports/components/c-see-all-link.css
+@tacc/core-styles/src/lib/_imports/elements/  html-elements.css
+@tacc/core-styles/src/lib/_imports/elements/  tacc-search-bar.css
+@tacc/core-styles/src/lib/_imports/elements/  tacc-search-bar.md
+@tacc/core-styles/src/lib/_imports/objects/   o-grid.css
+@tacc/core-styles/src/lib/_imports/objects/   o-offset-content.css
+@tacc/core-styles/src/lib/_imports/objects/   o-section.css
+@tacc/core-styles/src/lib/_imports/objects/   o-site.css
+@tacc/core-styles/src/lib/_imports/tools/     x-article-link.css
+@tacc/core-styles/src/lib/_imports/tools/     x-fake-border.css
+@tacc/core-styles/src/lib/_imports/tools/     x-grid.css
+@tacc/core-styles/src/lib/_imports/tools/     x-layout.css
+@tacc/core-styles/src/lib/_imports/tools/     x-overlay.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-article-list.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-article-preview.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-blockquote.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-breadcrumbs.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-cms-nav.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-document.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-footer.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-guide-doc.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-header.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-inline-dl.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-portal-nav.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-style-guide.css
+@tacc/core-styles/src/lib/_imports/trumps/    s-system-specs.css
+@tacc/core-styles/src/lib/_imports/trumps/    tacc-search-bar.css
+@tacc/core-styles/src/lib/_imports/trumps/    u-empty.css
 @tacc/core-styles/src/lib/_imports/trumps/    u-nested-text-content.css
 ```
 
