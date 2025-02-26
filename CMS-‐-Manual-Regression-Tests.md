@@ -20,6 +20,7 @@ Whenever CMS version increases by many releases.
 * Forms
     * [Tour Request Form](https://tacc.utexas.edu/about/tours/request/)
     * [VisLab Training Request](https://tacc.utexas.edu/use-tacc/visualization-services/reservations/training/)
+    * [Visualization Laboratory Reservation Requests](https://tacc.utexas.edu/use-tacc/visualization-services/reservations/)
     * [Ticket Submission Form](https://tacc.utexas.edu/about/help/)
     * [Protected Data Service](https://tacc.utexas.edu/about/security-and-compliance/protected-data-service/)
     * receive e-mail
